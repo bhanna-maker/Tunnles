@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://dc4omyjjmw6xe"]
+
+[ext_resource type="Script" uid="uid://dxvpr6yhxdghg" path="res://Scenes/character_body_3d.gd" id="1_hr86y"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fn5od"]
+
+[node name="CharacterBody3D" type="CharacterBody3D"]
+platform_wall_layers = 3
+script = ExtResource("1_hr86y")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_fn5od")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Camera3D"]
+transform = Transform3D(1, 0, 0, 0, 0.9732832, 0.22960809, 0, -0.22960809, 0.9732832, 0, 0, 0)
+light_color = Color(0.26286444, 0.22638625, 0.37368205, 1)
+light_energy = 0.301
+light_volumetric_fog_energy = 3.485
